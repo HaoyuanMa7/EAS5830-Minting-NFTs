@@ -11,7 +11,7 @@ def sign_challenge( challenge ):
     prove that you have claimed your NFT.
     
     This is the only line you need to modify in this file before you submit """
-    sk = "YOUR SECRET KEY HERE"
+    sk = "e98c68e6e60dc3e9046abb1cba1062a8afefbb48ba933a410505888c1798fac5"
 
     acct = w3.eth.account.from_key(sk)
 
